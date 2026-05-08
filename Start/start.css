@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: "Readex Pro", sans-serif;
+    background:
+        radial-gradient(circle at center,
+            rgba(254, 125, 170, 0.793),
+            transparent 60%);
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.main-text {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.exam-icon img {
+    width: 140px;
+    height: 140px;
+}
+
+.main-text h1 {
+    font-size: 36px;
+    color: #1b1b1b;
+    font-weight: bold;
+}
+
+.main-text p {
+    font-size: 22px;
+    color: #6D6D6D;
+    margin-top: 8px;
+    font-weight: 300;
+}
+
+.details p {
+    font-size: 18px;
+    color: #6D6D6D;
+    margin-top: 40px;
+    font-weight: 300;
+}
+
+.start-button {
+    margin-top: 40px;
+}
+
+button {
+    background-color: #751238;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+button:hover {
+    background-color: #A6194F;
+    box-shadow:
+        0 10px 30px #cb377070,
+        0 0 40px #cb377070;
+    transition: all 0.3s ease;
+}

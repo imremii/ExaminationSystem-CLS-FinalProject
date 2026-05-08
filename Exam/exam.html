@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examination System</title>
+    <link rel="stylesheet" href="exam.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css"/>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css"/>
+    <link href="/Assets/Exam Icon.png" rel="icon" type="image/x-icon">
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-container">
+        <div class="text-container">
+          <div class="js"><p>JavaScript Exam</p></div>
+          <div class="course"><p>CLS Course</p></div>
+        </div>
+
+        <div class="timer">
+          <span class="countdown font-mono text-2xl text-[#751238] font-bold bg-[#fec0d5d8] p-4 rounded-lg">
+            <span id="hours" style="--value: 00">00</span>
+            :
+            <span id="minutes" style="--value: 30; --digits: 2">30</span>
+            :
+            <span id="seconds" style="--value: 59; --digits: 2">59</span>
+          </span>
+        </div>
+
+        <div>
+          <div class="left-side">
+            <div class="progress-text">
+              <p>Progress:</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="exam-container">
+      <div class="left-column">
+        <div class="head-cont">
+        <div class="q-num">
+          <p>Question _ of 10</p>
+        </div>
+        <div class="bookmark-icon">
+            <div class="b-container">
+                  <img src="/Assets/stash_save-ribbon-1.png" class="bookmark-off">
+                 <img src="/Assets/bookmark.png" class="bookmark-on hiddenn">
+            </div>
+        </div>
+        </div>
+        <div class="q-head">
+            <form id="exam-answers" action="#" method="get">
+          <p>
+            What will be the output of the following code snippet?<br />
+            print(typeof(NaN));
+          </p>
+        </div>
+        <div class="choice-container">
+          <div class="choice">
+            <label class="btn-cont" for="a">
+              <input type="radio" id="a" name="q-answer" value="1" class="w-4 h-4 accent-[#751238]"/>
+              <span>A. Number</span>
+            </label>
+          </div>
+          <div class="choice">
+            <label class="btn-cont" for="b">
+              <input type="radio" id="b" name="q-answer" value="2" class="w-4 h-4 accent-[#751238]"/>
+              <span>B. String</span>
+            </label>
+          </div>
+          <div class="choice">
+            <label class="btn-cont" for="c">
+              <input type="radio" id="c" name="q-answer" value="3" class="w-4 h-4 accent-[#751238]"/>
+              <span>C. NAN</span>
+            </label>
+          </div>
+          <div class="choice">
+            <label class="btn-cont" for="d">
+              <input type="radio" id="d" name="q-answer" value="4" class="w-4 h-4 accent-[#751238]"/>
+              <span>D. Object</span>
+            </label>
+          </div>
+        </div>
+    </form>
+ </div>
+
+      <div class="right-column">
+        <div class="navigation">
+            <div class="nav-content">
+                <div class="q-icon">
+                    <img src="/Assets/question.png">
+                </div>
+                <div class="font-medium text-lg"><p>All Questions</p></div>
+            </div>
+            <div class="pagination-exam">
+                <div class="one tap active">1</div>
+                <div class="two tap">2</div>
+                <div class="three tap">3</div>
+                <div class="four tap">4</div>
+                <div class="five tap">5</div>
+                <div class="six tap">6</div>
+                <div class="seven tap">7</div>
+                <div class="eight tap">8</div>
+                <div class="nine tap">9</div>
+                <div class="ten tap">10</div>
+            </div>
+        </div>
+        <div class="bookmark">
+             <div class="book-content">
+               <img src="/Assets/bookmark.png" class="b-icon">
+                <div class="font-medium text-lg"><p>Bookmarks</p></div>
+            </div>
+            <div class="bookmark-exam">
+                <div class="wahed tap2"></div>
+                <div class="etnen tap2"></div>
+                <div class="talata tap2"></div>
+                <div class="arb3a tap2"></div>
+                <div class="khamsa tap2"></div>
+                <div class="seta tap2"></div>
+                <div class="sab3a tap2"></div>
+                <div class="tmanya tap2"></div>
+                <div class="ts3a tap2"></div>
+                <div class="3ashra tap2"></div>
+            </div>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class="buttons-container">
+      <div class="prev move"><button>Previous</button></div>
+      <div class="next move"><button>Next</button></div>
+      <div class="submit"><button>Submit All Answers</button></div>
+    </div>
+    <script src="/Exam/exam.js"></script>
+  </body>
+</html>

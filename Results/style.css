@@ -1,0 +1,228 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Readex Pro", sans-serif;
+}
+
+
+.content {
+
+    position: relative;
+
+    /* Grid */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "image image image"
+        " text text text"
+        "card1 card2 card3"
+        "btn btn btn";
+
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background-color: white;
+
+    margin: 0px auto;
+    margin-top: 20px;
+
+    padding: 50px 20px;
+    border-radius: 20px;
+
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+
+}
+
+
+
+
+/* Nav Bar */
+.nav-text {
+
+    grid-area: navbar;
+    background-color: #FFFFFF;
+    border-bottom: 2px solid whitesmoke;
+    padding-top: 20px;
+    padding-left: 80px;
+    padding-bottom: 20px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.nav-text p {
+    color: #7C7C7C;
+}
+
+
+
+
+/* Congratulation Icon */
+
+.results-card-image {
+    grid-area: image;
+}
+
+#cong-img {
+    width: 70px;
+}
+
+
+
+
+/* Background Circle */
+.bg-circle {
+    width: 70vw;
+    height: 50vh;
+    border-radius: 100%;
+    background-color: #FF197266;
+    filter: blur(150px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+
+
+/* Card Text */
+.results-card-text {
+    grid-area: text;
+}
+
+.results-card-text p {
+    color: #6D6D6D;
+
+}
+
+
+
+/* Cards */
+
+.card-shape {
+
+    background-color: #FFF0F6;
+    min-height: 150px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card-shape p {
+    color: #7F7F7F;
+}
+
+
+.correct-answers {
+    grid-area: card1;
+    color: #4D9736;
+}
+
+.total-marks {
+    grid-area: card2;
+    color: #751238;
+}
+
+.percentages {
+    grid-area: card3;
+    color: #4D9736;
+}
+
+
+
+/* Button */
+.btn {
+
+    grid-area: btn;
+
+}
+
+button {
+    background-color: #751238;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 10px 80px;
+
+}
+
+button:hover {
+   background-color: #A6194F;
+   transition: all 0.3s ease;
+}
+
+
+
+/* passed */
+.passed{
+
+
+    background-color: #E0F2DA;
+    color: #4D9736;
+
+
+}
+
+
+/* Green Badge */
+.badge {
+    position: absolute;
+    top: 20px;
+    right: 0px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 6px 12px;
+
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    font-size: 14px;
+
+}
+
+
+
+/* failed */
+.failed {
+
+
+    background-color: #FFE8E8;
+    color: #CC072E;
+
+
+}
+
+
+
+/* Appearance For Small Screen */
+
+@media screen and (max-width: 395px) {
+    .content {
+        height: 100%;
+        grid-template-columns: 1fr;
+        grid-template-areas: "image"
+            "text"
+            "card1"
+            "card2"
+            "card3"
+            "btn";
+
+    }
+
+    .nav-text {
+        padding-left: 40px;
+
+    }
+}

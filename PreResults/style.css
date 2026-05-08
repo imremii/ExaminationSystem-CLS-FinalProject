@@ -1,0 +1,142 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Readex Pro", sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "navbar"
+        "content";
+
+
+}
+
+
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-area: content;
+    grid-template-areas: "image" "text" "spinner";
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    margin: 0px auto;
+    margin-top: 20px;
+
+    padding-top: 50px;
+    padding-bottom: 80px;
+    border-radius: 20px;
+
+    width: 100%;
+    max-width: 500px;
+
+    text-align: center;
+
+
+
+}
+
+.nav-text {
+    grid-area: navbar;
+    background-color: #FFFFFF;
+    border-bottom: 2px solid whitesmoke;
+    padding-top: 20px;
+    padding-left: 80px;
+    padding-bottom: 20px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.nav-text p {
+    color: #7C7C7C;
+}
+
+
+
+#cong-img {
+    width: 70px;
+}
+
+
+
+.bg-circle {
+    width: 70vw;
+    height: 50vh;
+    border-radius: 50%;
+    background-color: #FF197266;
+    filter: blur(150px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+
+.results-card-text p {
+    color: #6D6D6D;
+}
+
+
+
+.results-card-image {
+
+    grid-area: image;
+
+}
+
+.results-card-text {
+    grid-area: text;
+}
+
+
+
+/* loading  Animation */
+.loader {
+    margin: 0 auto;
+    grid-area: spinner;
+    justify-content: center;
+    align-items: center;
+
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+
+    border: 8px solid transparent;
+    border-top: 8px solid #6b1436;
+
+    border-bottom: 8px solid #6b1436;
+    animation: spin 1.2s linear infinite;
+    margin-top: 150px;
+
+}
+
+/* Define the rotation of loading */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Appearance For Small Screen */
+
+@media screen and (max-width: 395px) {
+    .content {
+        height: 100%;
+
+    }
+
+    .nav-text{
+        padding-left: 40px;
+
+    }
+}
